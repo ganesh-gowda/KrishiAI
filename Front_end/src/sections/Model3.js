@@ -7,9 +7,6 @@ const FILE_LIMITS = {
   allowedTypes: ['image/jpeg', 'image/png', 'image/gif', 'image/webp'],
 };
 
-// Supported crops for disease detection
-const SUPPORTED_CROPS = ["Potato"];
-
 function Form({ onSubmit }) {
   const [image, setImage] = useState(null);
   const [fileName, setFileName] = useState("");

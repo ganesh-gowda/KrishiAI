@@ -13,19 +13,19 @@ const Footer = () => {
     resources: [
       { name: "Farming Tips", href: "#tips" },
       { name: "Crop Calendar", href: "#calendar" },
-      { name: "API Documentation", href: "#" },
-      { name: "Help Center", href: "#" },
+      { name: "API Documentation", href: "/#" },
+      { name: "Help Center", href: "/#" },
     ],
     company: [
-      { name: "About Us", href: "#" },
-      { name: "Contact", href: "#" },
-      { name: "Careers", href: "#" },
-      { name: "Press Kit", href: "#" },
+      { name: "About Us", href: "/#" },
+      { name: "Contact", href: "/#" },
+      { name: "Careers", href: "/#" },
+      { name: "Press Kit", href: "/#" },
     ],
     legal: [
-      { name: "Privacy Policy", href: "#" },
-      { name: "Terms of Service", href: "#" },
-      { name: "Cookie Policy", href: "#" },
+      { name: "Privacy Policy", href: "/#" },
+      { name: "Terms of Service", href: "/#" },
+      { name: "Cookie Policy", href: "/#" },
     ],
   };
 
@@ -49,7 +49,7 @@ const Footer = () => {
             <div className="flex gap-3">
               {/* Twitter/X */}
               <a
-                href="#"
+                href="https://x.com"
                 className="w-10 h-10 bg-emerald-800 hover:bg-emerald-700 rounded-lg flex items-center justify-center transition-colors"
                 aria-label="Twitter"
               >
@@ -59,7 +59,7 @@ const Footer = () => {
               </a>
               {/* Facebook */}
               <a
-                href="#"
+                href="https://facebook.com"
                 className="w-10 h-10 bg-emerald-800 hover:bg-emerald-700 rounded-lg flex items-center justify-center transition-colors"
                 aria-label="Facebook"
               >
@@ -69,7 +69,7 @@ const Footer = () => {
               </a>
               {/* Instagram */}
               <a
-                href="#"
+                href="https://instagram.com"
                 className="w-10 h-10 bg-emerald-800 hover:bg-emerald-700 rounded-lg flex items-center justify-center transition-colors"
                 aria-label="Instagram"
               >
@@ -79,7 +79,7 @@ const Footer = () => {
               </a>
               {/* LinkedIn */}
               <a
-                href="#"
+                href="https://linkedin.com"
                 className="w-10 h-10 bg-emerald-800 hover:bg-emerald-700 rounded-lg flex items-center justify-center transition-colors"
                 aria-label="LinkedIn"
               >
@@ -89,7 +89,7 @@ const Footer = () => {
               </a>
               {/* YouTube */}
               <a
-                href="#"
+                href="https://youtube.com"
                 className="w-10 h-10 bg-emerald-800 hover:bg-emerald-700 rounded-lg flex items-center justify-center transition-colors"
                 aria-label="YouTube"
               >

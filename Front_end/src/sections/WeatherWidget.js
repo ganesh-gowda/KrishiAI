@@ -1,27 +1,27 @@
 import React, { useState, useEffect } from "react";
 
+// Simulated weather data for demo purposes
+const MOCK_WEATHER_DATA = {
+  temperature: 28,
+  humidity: 65,
+  windSpeed: 12,
+  condition: "Partly Cloudy",
+  rainfall: 0,
+  uvIndex: 6,
+  forecast: [
+    { day: "Today", high: 28, low: 22, condition: "sunny" },
+    { day: "Tomorrow", high: 30, low: 23, condition: "cloudy" },
+    { day: "Wed", high: 27, low: 21, condition: "rainy" },
+    { day: "Thu", high: 25, low: 20, condition: "rainy" },
+    { day: "Fri", high: 29, low: 22, condition: "sunny" },
+  ],
+  farmingTip: "Good day for irrigation. Consider watering crops in early morning to reduce evaporation.",
+};
+
 const WeatherWidget = () => {
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(true);
   const [location, setLocation] = useState("Loading...");
-
-  // Simulated weather data for demo purposes
-  const mockWeatherData = {
-    temperature: 28,
-    humidity: 65,
-    windSpeed: 12,
-    condition: "Partly Cloudy",
-    rainfall: 0,
-    uvIndex: 6,
-    forecast: [
-      { day: "Today", high: 28, low: 22, condition: "sunny" },
-      { day: "Tomorrow", high: 30, low: 23, condition: "cloudy" },
-      { day: "Wed", high: 27, low: 21, condition: "rainy" },
-      { day: "Thu", high: 25, low: 20, condition: "rainy" },
-      { day: "Fri", high: 29, low: 22, condition: "sunny" },
-    ],
-    farmingTip: "Good day for irrigation. Consider watering crops in early morning to reduce evaporation.",
-  };
 
   const getWeatherIcon = (condition) => {
     switch(condition) {
@@ -56,7 +56,7 @@ const WeatherWidget = () => {
   useEffect(() => {
     // Simulate API call
     setTimeout(() => {
-      setWeather(mockWeatherData);
+      setWeather(MOCK_WEATHER_DATA);
       setLocation("Your Farm Location");
       setLoading(false);
     }, 1000);
